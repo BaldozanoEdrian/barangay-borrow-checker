@@ -1,0 +1,12 @@
+# Ignore the database connection (Keep your password private!)
+includes/db.php
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code specific settings
+.vscode/
+
+# Ignore local environment files if you decide to use them later
+.env
